@@ -94,15 +94,34 @@ export default function Footer() {
             <div className="footer-heading">Our Location</div>
             <div className="map-container mb-4">
               <iframe
-                src="https://www.google.com/maps?q=28.5844929,77.3196276&z=21&output=embed"
+                src="https://www.google.com/maps?q=28.5844929,77.3196276&z=16&output=embed"
                 width="100%"
-                height="450"
+                height="350"
                 style={{ border: 0 }}
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                title="Sai Tech Connector Source"
+                title="Sai Tech Connector Source Location"
                 allowFullScreen
               />
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=28.5844929%2C77.3196276&query_place_id=ChIJ1wmPylnkDDkREdl7xmqcQLE"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-2 inline-flex items-center gap-2 text-sm text-cyan-400 hover:text-cyan-300 transition-colors mb-4"
+              >
+                <svg
+                  width="17"
+                  height="17"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                >
+                  <path d="M15 3h6v6M10 14 21 3" />
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                </svg>
+                Open in Google Maps
+              </a>
             </div>
             <div>
               <address className="footer-address">
