@@ -81,13 +81,17 @@ export default function Contact({ notify }) {
               </ContactDetail>
               <ContactDetail type="address" label="Address">
                 <a
-                  href="https://www.google.com/search?q=saitech%20connector%20source"
+                  href="https://maps.app.goo.gl/Qum9v9JGc2DtByKo6"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-white rounded-lg font-semibold hover:font-bold transition"
-                >V-19, 2nd Floor, Sector 5, Harola Main Market
-                <br />
-                Noida, Uttar Pradesh — 201301
+                  className="hover:text-cyan-400 transition-colors underline decoration-transparent hover:decoration-current"
+                >
+                  V-19, 2nd Floor, Sector 5, Harola Main Market
+                  <br />
+                  Noida, Uttar Pradesh — 201301
+                  <span className="block items-center gap-1 text-xs text-cyan-400 mt-1">
+                    <icon name="map-pin" size="xs" /> View on Google Maps ↗
+                  </span>
                 </a>
               </ContactDetail>
             </div>

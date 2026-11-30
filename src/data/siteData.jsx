@@ -11,7 +11,7 @@ export const products = [
     specs: [
       "Range: 2 pins to 16+ pins",
       "Pitch: 2.54 mm",
-      "Min. order: 10 pcs"
+      "Multiple insulation options: PVC, Silicone, Teflon"
     ],
     price: "₹ Best in the market",
     colors: ["#8B0F14","#C01820","#1a1a1a","#2d2d2d","#444","#E8252F"]
@@ -24,12 +24,12 @@ export const products = [
       "/products/P-2-IMG3.jpg"
     ],
     desc: "Standard and Custom-routed Flat Ribbon Cable based connectors for automotive OEM applications. Available in chinese and FCI connectors upto 64 pins.",
-    specs: ["IP67 protection", "Pin count: 2–12", "Material: PA66 + GF30"],
+    specs: ["IP67 protection", "Pin count: 6–64", "Material: PA66 + GF30"],
     price: "₹ Best in the market",
     colors: ["#1a3a1a","#2d6b2d","#C01820","#1a1a1a","#555","#3a3a3a"]
   },
   {
-    name: "RJ45 Connectors and CAT 6 Cables", badge: "Home/Industrial Use",
+    name: "RJ45 Connectors and CAT 6 Cables", badge: "Commercial/Industrial",
     images: [
       "/products/P-3-IMG1.jpg",
       "/products/P-3-IMG2.jpg",
@@ -42,7 +42,7 @@ export const products = [
   },
   {
     name: "D-Subminiature (D-Sub) Connectors",
-    badge: "Industrial/Automotive",
+    badge: "Industrial/Commercial",
     images: [
       "/products/P-4-IMG1.jpg",
       "/products/P-4-IMG2.jpg",
@@ -50,7 +50,7 @@ export const products = [
     ],
     desc: "High-quality D-Subminiature connectors for industrial automation, communication systems, and automotive OEM applications. Available in standard and custom configurations assembly with multi-core round cables and durable metal or plastic housings.",
     specs: [
-      "Range: 9 pins to 50+ pins",
+      "Range: 9 pins to 78 pins",
       "Connector types: Male & Female",
       "Applications: Industrial, Automotive & Networking"
     ],
@@ -59,7 +59,7 @@ export const products = [
   },
   {
     name: "L-Type D-Sub Connectors",
-    badge: "Industrial/Automotive",
+    badge: "Industrial",
     images: [
       "/products/P-5-IMG1.jpg",
       "/products/P-5-IMG2.jpg",
@@ -67,7 +67,7 @@ export const products = [
     ],
     desc: "High-quality L-Type D-Sub connectors designed for industrial automation, control panels, communication systems, and automotive OEM applications. Available in standard and custom configurations with angled connector housings, multi-core round cable assemblies, and durable metal or plastic construction for reliable electrical connections.",
     specs: [
-      "Range: 9 pins to 50+ pins",
+      "Range: 9 pins to 78 pins",
       "Connector types: Male & Female",
       "Applications: Industrial, Automotive & Control Systems"
     ],
@@ -76,7 +76,7 @@ export const products = [
   },
   {
     name: "JST-SM Series Connectors",
-    badge: "Best Seller",
+    badge: "Industrial/Automotive",
     images: [
       "/products/P-6-IMG1.jpg",
       "/products/P-6-IMG2.jpg",
@@ -84,7 +84,7 @@ export const products = [
     ],
     desc: "High-quality JST-SM connector wire harnesses designed for LED lighting, automotive electronics, PCB boards, and industrial OEM applications. Available in standard and custom cable assemblies with multiple pin configurations, different wire options, and durable PVC-insulated wires for secure and reliable electrical connections.",
     specs: [
-      "Pin configurations: 2 pins to 15+ pins",
+      "Pin configurations: 2 pins to 18 pins",
       "Pitch: 2.5 mm",
       "Applications: LED Lighting, Automotive & Electronics"
     ],
