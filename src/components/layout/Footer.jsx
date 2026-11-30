@@ -1,0 +1,37 @@
+const companyLinks = [["Home","#hero"],["Products","#products"],["About Us","#why"],["Contact","#contact"],["Request Quote","#contact"]];
+const productLinks = ["Wire Harnesses","PCB Connectors","Automotive Connectors","Panel Connectors","Crimping Tools"];
+
+export default function Footer() {
+  return <footer><div className="max-w-7xl mx-auto px-6 pt-14 pb-6">
+    <div className="grid grid-cols-1 md:grid-cols-3 gap-10 pb-10 border-b border-gray-700">
+      <div><div className="mb-4 flex items-start gap-3">
+        <div className="my-auto">
+          <span className="brand-symbol"><img src="/logo-3.png" alt="Sai Tech logo" className="w-auto h-12 object-contain my-auto" /></span>
+        </div>
+        <div>
+          <span className="font-cond font-black text-white text-2xl tracking-wide">SAI TECH</span><span className="font-cond font-medium text-gray-300 text-sm block tracking-widest">CONNECTOR SOURCE</span></div>
+        </div>
+        <p className="text-gray-400 text-sm leading-relaxed mb-5">Manufacturer and supplier of electrical connectors, wire harnesses, and cable assemblies. Serving industrial, automotive, and manufacturing sectors since 2009.</p>
+        {/* <div className="footer-heading">Certifications</div><div className="flex gap-2 flex-wrap">{["ISO 9001:2015","IATF 16949","RoHS"].map(item=><span className="certification" key={item}>{item}</span>)}</div> */}
+      </div>
+      <div className="grid grid-cols-2 gap-6"><div><div className="footer-heading">Company</div>{companyLinks.map(([label,href])=><a href={href} className="footer-link" key={label}>{label}</a>)}</div><div><div className="footer-heading">Products</div>{productLinks.map(item=><span className="footer-link" key={item}>{item}</span>)}</div></div>
+      <div>
+        <div className="footer-heading">Our Location</div>
+        <div className="map-container mb-4">
+          <iframe
+            src="https://www.google.com/maps?q=28.5844929,77.3196276&z=21&output=embed"
+            width="100%"
+            height="450"
+            style={{ border: 0 }}
+            loading="lazy"
+            referrerPolicy="no-referrer-when-downgrade"
+            title="Sai Tech Connector Source Location"
+            allowFullScreen
+          />
+        </div>
+        <address className="footer-address">V-19, 2nd Floor, Sector 5, Harola Main Market<br/>Noida, Uttar Pradesh — 201301<br/><a href="tel:+918800570928">+91 88005 70928</a><br/><a href="mailto:sales@saitechconnector.com">saitechconnectors@gmail.com</a></address>
+      </div>
+    </div>
+    <div className="flex flex-col sm:flex-row justify-between items-center pt-5 gap-3"><p className="text-gray-600 text-xs">© 2026 Sai Tech Connector Source. All rights reserved.</p><p className="text-gray-700 text-xs">Made in India 🇮🇳 · Noida, Uttar Pradesh</p></div>
+  </div></footer>;
+}
