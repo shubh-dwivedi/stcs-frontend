@@ -83,7 +83,7 @@ export default function Footer() {
                     loading="lazy"
                   />
                   <span className="text-white mt-2 block text-center">
-                    Visit Sai Tech Google Business Profile
+                    Visit our Google Business Profile
                   </span>
                 </a>
               </div>
