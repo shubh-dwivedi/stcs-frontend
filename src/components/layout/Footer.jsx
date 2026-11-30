@@ -69,17 +69,17 @@ export default function Footer() {
                   </span>
                 ))}
               </div>
-              <div className="inline-block flex md:hidden">
+              <div className="inline-block flex md:hidden col-span-2">
                 <a
                   href="https://local.google.com/place?placeid=ChIJ1wmPylnkDDkREdl7xmqcQLE&utm_medium=noren&utm_source=gbp&utm_campaign=2026"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-block mt-5"
+                  className="inline-block mt-5 w-[90%] mx-auto"
                 >
                   <img
                     src="/google-profile.png"
                     alt="Visit Sai Tech Google Business Profile"
-                    className="w-80 h-auto object-contain rounded-md hover:opacity-80 transition-opacity"
+                    className="w-full h-auto object-contain rounded-md hover:opacity-80 transition-opacity"
                     loading="lazy"
                   />
                   <span className="text-white mt-2 block text-center">
