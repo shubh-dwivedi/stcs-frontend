@@ -86,7 +86,7 @@ export default function Contact({ notify }) {
                   rel="noopener noreferrer"
                   className="hover:text-cyan-400 transition-colors underline decoration-transparent hover:decoration-current"
                 >
-                  V-19, 2nd Floor, Sector 5, Harola Main Market
+                  V-19, 1st Floor, Sector 5, Harola Main Market
                   <br />
                   Noida, Uttar Pradesh — 201301
                   <span className="block items-center gap-1 text-xs text-cyan-400 mt-1">

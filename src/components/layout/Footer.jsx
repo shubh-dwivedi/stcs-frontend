@@ -125,7 +125,7 @@ export default function Footer() {
             </div>
             <div>
               <address className="footer-address">
-                V-19, 2nd Floor, Sector 5, Harola Main Market
+                V-19, 1st Floor, Sector 5, Harola Main Market
                 <br />
                 Noida, Uttar Pradesh — 201301
                 <br />
